@@ -112,6 +112,20 @@
     "creditLabel": "Foto"
   },
   {
+    "id": "leon-xiv-trabajo-sindicatos-argentina-2026",
+    "title": "León XIV defendió a los sindicatos y reclamó una economía al servicio de los trabajadores",
+    "summary": "En Buenos Aires, el Papa reivindicó el trabajo digno, la protección de los sindicatos y el papel de las políticas públicas frente al desempleo y la automatización.",
+    "category": "Argentina · Trabajo · Justicia social",
+    "date": "2026-11-10T12:45:00-03:00",
+    "dateDisplay": "10 NOV 2026",
+    "place": "Puerto Madero · Buenos Aires",
+    "url": "noticias/leon-xiv-trabajo-sindicatos-argentina-2026.html",
+    "image": "https://arbia.org.ar/imagenes/leon4.jpg",
+    "imageAlt": "León XIV en su visita a Argentina; fotografía de archivo, no corresponde al discurso en la UCA",
+    "photoCredit": "ARBIA (archivo)",
+    "creditLabel": "Foto"
+  },
+  {
     "id": "santiago-pena-boveda-oculta-2026",
     "title": "Bóveda oculta en la casa de Peña: Fiscalía no logra abrir la segunda puerta",
     "summary": "La Fiscalía confirmó el allanamiento por la causa Ueno Bank; ABC Color reportó que hallaron una bóveda tras una pared falsa y no pudieron abrir su segunda compuerta.",
@@ -742,6 +756,20 @@
     "url": "noticias/tcp-paro-indeterminado-servicios-minimos-2026.html"
   },
   {
+    "id": "frente-amplio-movilizacion-palestina-gestiones-diplomaticas-2026",
+    "title": "Frente Amplio convoca a marchar por Palestina y pide al gobierno más acciones diplomáticas",
+    "summary": "El Frente Amplio convocó a una movilización por Palestina, condenó las acciones del gobierno de Benjamín Netanyahu y exhortó al gobierno uruguayo a profundizar las gestiones diplomáticas.",
+    "category": "Política nacional · Palestina",
+    "date": "2026-09-16T10:00:00-03:00",
+    "dateDisplay": "16 SEP 2026",
+    "place": "Montevideo · Uruguay",
+    "url": "noticias/frente-amplio-movilizacion-palestina-gestiones-diplomaticas-2026.html",
+    "image": "https://www.pitcnt.uy/sites/default/files/styles/escala_1000x1000/public/2025-08/paro-5.jpg?itok=hUimRUB4",
+    "imageAlt": "Bandera palestina desplegada durante una movilización del PIT-CNT en Montevideo",
+    "photoCredit": "Gianni Schiaffarino / PIT-CNT (archivo)",
+    "creditLabel": "Foto"
+  },
+  {
     "id": "horacio-fernandez-moteles-gratis-itaugua-paraguay-2026",
     "title": "Candidato de derecha promete 24 horas gratis en los cuatro moteles de su familia si gana por más de 10.000 votos",
     "summary": "Horacio Fernández, candidato colorado a la Intendencia de Itauguá, prometió abrir gratis durante 24 horas los cuatro moteles familiares si logra una victoria por más de 10.000 votos.",
@@ -792,6 +820,20 @@
     "imageAlt": "Donald Trump llega a Washington tras descender del helicóptero presidencial",
     "photoCredit": "José Luis Magaña / AP · 13 de setiembre de 2026",
     "url": "noticias/corte-suprema-frena-trump-voto-correo-legislativas-2026.html"
+  },
+  {
+    "id": "banco-mundial-300-millones-uruguay-competitividad-2026",
+    "title": "Banco Mundial aprueba US$ 300 millones para reformas de competitividad en Uruguay",
+    "summary": "El Banco Mundial aprobó US$ 300 millones para respaldar reformas de competitividad, inversión, empleo y sostenibilidad fiscal en Uruguay.",
+    "category": "Economía · Política pública",
+    "date": "2026-09-15T10:00:00-03:00",
+    "dateDisplay": "15 SEP 2026",
+    "place": "Montevideo · Uruguay",
+    "url": "noticias/banco-mundial-300-millones-uruguay-competitividad-2026.html",
+    "image": "https://dialogue.earth/content/uploads/2024/11/PT_Uruguai-eleicao-presidencial-Yamandu-Orsi-Carolina-Cosse_Santiago-Mazzarovich_dpa_Alamy_2YCDT9X-1.jpg",
+    "imageAlt": "Yamandú Orsi en una fotografía de archivo",
+    "photoCredit": "Santiago Mazzarovich / dpa / Alamy (archivo)",
+    "creditLabel": "Foto"
   },
   {
     "id": "formacion-docente-paro-48-horas-clases-virtuales-2026",
@@ -1143,6 +1185,65 @@
     "imageAlt": "Donald Trump durante una entrevista en la Casa Blanca, el 6 de agosto de 2026",
     "photoCredit": "Molly Riley / Casa Blanca · Archivo, 6 de agosto de 2026",
     "url": "noticias/trump-videos-ia-ataque-iran-2026.html"
+  },
+  {
+    "id": "la-gran-palestina-presion-politica-fic-2026",
+    "title": "La gran Palestina se suspendió tras presión política y volvió a la pantalla 14 días después",
+    "summary": "El CEICO suspendió La gran Palestina en la FIC después de cuestionamientos de legisladores. Catorce días más tarde, el documental se proyectó en Cine Universitario.",
+    "category": "Universidad · Gaza · Libertad de expresión",
+    "date": "2026-08-31T15:00:00-03:00",
+    "dateDisplay": "31 AGO 2026",
+    "place": "Montevideo · Uruguay",
+    "url": "noticias/la-gran-palestina-presion-politica-fic-2026.html",
+    "image": "assets/features/gran-palestina-2026-slide-01.webp",
+    "imageAlt": "Portada del carrusel sobre la suspensión de La gran Palestina",
+    "photoCredit": "Archivo Popular. Foto de la FIC: Marcos Guiponi / Just Crea. Imagen del documental: La gran Palestina / la diaria",
+    "creditLabel": "Diseño",
+    "imageFit": "contain"
+  },
+  {
+    "id": "lula-tse-flavio-bolsonaro-2026",
+    "title": "La campaña de Lula denuncia un “showmício” empresarial y pide anular la candidatura de Flávio Bolsonaro",
+    "summary": "La coalición de Lula presentó cuatro acciones ante el TSE y pidió anular la candidatura de Flávio Bolsonaro por un presunto showmício y otras infracciones electorales.",
+    "category": "Brasil · Elecciones 2026",
+    "date": "2026-08-30T13:41:00-03:00",
+    "dateDisplay": "30 AGO 2026",
+    "place": "Barretos · Brasil",
+    "url": "noticias/lula-tse-flavio-bolsonaro-2026.html",
+    "image": "assets/news/flavio-bolsonaro-barretos-joel-silva-2026.webp",
+    "imageAlt": "Flávio Bolsonaro habla ante el público de la Festa do Peão de Barretos",
+    "photoCredit": "Joel Silva / Folhapress",
+    "creditLabel": "Foto"
+  },
+  {
+    "id": "30-agosto-detenidos-desaparecidos-uruguay-2026",
+    "title": "30 de agosto: el Estado uruguayo todavía debe respuestas sobre los desaparecidos",
+    "summary": "La nómina oficial uruguaya llegó a 205 casos en 2026. La INDDHH mantiene 162 investigaciones activas y analiza otras 81 denuncias de desaparición.",
+    "category": "Memoria · Verdad · Justicia",
+    "date": "2026-08-30T09:00:00-03:00",
+    "dateDisplay": "30 AGO 2026",
+    "place": "Uruguay",
+    "url": "noticias/30-agosto-detenidos-desaparecidos-uruguay-2026.html",
+    "image": "assets/features/desaparecidos-2026-slide-01.webp",
+    "imageAlt": "Portada del carrusel del 30 de agosto con la pregunta Dónde están",
+    "photoCredit": "Archivo Popular. Foto: Federico Rodríguez / Presidencia de la República",
+    "creditLabel": "Diseño",
+    "imageFit": "contain"
+  },
+  {
+    "id": "magisterio-ocupacion-presupuesto-uruguay-2026",
+    "title": "Magisterio en conflicto: cursos que no abren, presupuesto insuficiente y 24 días de ocupación",
+    "summary": "El conflicto en Magisterio reúne cursos que no se abren, trabas entre planes, problemas de accesibilidad y una asignación presupuestal diez veces menor a la solicitada por ANEP.",
+    "category": "Educación pública · Formación docente",
+    "date": "2026-08-29T18:00:00-03:00",
+    "dateDisplay": "29 AGO 2026",
+    "place": "Institutos Normales · Montevideo",
+    "url": "noticias/magisterio-ocupacion-presupuesto-uruguay-2026.html",
+    "image": "assets/features/magisterio-2026-slide-01.webp",
+    "imageAlt": "Portada del carrusel Qué está pasando en Magisterio",
+    "photoCredit": "Archivo Popular. Foto: Rodrigo Viera Amaral / la diaria",
+    "creditLabel": "Diseño",
+    "imageFit": "contain"
   },
   {
     "id": "rai-aparta-ranucci-report-2026",

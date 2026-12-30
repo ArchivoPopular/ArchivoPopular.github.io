@@ -16,6 +16,10 @@ Las noticias deben conservar la línea editorial y el sistema de verificación d
 
 No deben almacenarse claves de servicios ni credenciales dentro del repositorio.
 
+## Enlaces entre notas
+
+`node scripts/enlazar-notas.mjs` arma, a partir de `data/noticias.json`, las tarjetas fijas de `noticias.html`, el bloque "Notas relacionadas" de cada nota, la ficha `NewsArticle` donde falte y `feed.xml`. Se ejecuta solo al publicar en `main`. Avisa si una nota de `noticias/` no está en `data/noticias.json`. Para recalcular las relacionadas de una nota, borrar su bloque `relacionadas` y volver a ejecutarlo.
+
 ## Buscador
 
 El buscador usa `data/buscador.json` para consultar el texto completo de las noticias, las historias, el archivo político, los perfiles de fotógrafos y la información institucional. La búsqueda funciona sin servicios externos, distingue relevancia y no se ve afectada por mayúsculas o tildes.
